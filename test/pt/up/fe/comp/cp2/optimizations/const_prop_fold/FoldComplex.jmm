@@ -1,0 +1,8 @@
+class FoldComplex {
+  public int compute() {
+    int x;
+    x = (2 + 3) * 4 - 5;
+    return x;
+  }
+  public static void main(String[] args) {}
+}

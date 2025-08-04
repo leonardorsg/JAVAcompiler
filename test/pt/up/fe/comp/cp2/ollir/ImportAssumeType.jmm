@@ -1,0 +1,11 @@
+import X;
+class Test {
+
+    public void foo(X x){
+        boolean b;
+        b = x.bar();
+    }
+
+	public static void main(String[] args) {
+	}
+}

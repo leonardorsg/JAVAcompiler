@@ -1,0 +1,25 @@
+import A;
+
+class AssumeArguments {
+
+
+    public static void main(String[] args) {
+
+    }
+
+    public int bar() {
+        A a;
+        boolean b;
+
+        a = new A();
+        b = false;
+
+        return a.foo(b);
+    }
+}
+//SE EXISTE UM IMPORT, ENTÃO
+//
+//  bool a; a = M.foo() -> então foo retorna bool
+//
+//  M a;
+//  return a.foo(b); -> então boo() retorna

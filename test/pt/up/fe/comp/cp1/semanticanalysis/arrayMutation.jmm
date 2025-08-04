@@ -1,0 +1,36 @@
+import io;
+
+class IA {
+
+    public int mutation(int child) {
+        int[] arr;
+        String[] srtArr;
+        int aux;
+        arr = new int[10];
+        arr[child] = 3;
+
+        aux = arr[child];
+
+        arr[child + 1] = arr[child+1];
+
+        return aux;
+    }
+
+
+    public static void main(String[] args) {
+
+        int val;
+
+        IA genetic;
+        genetic = new IA();
+
+        val = genetic.mutation(5);
+
+        //io.println(val); // 3
+
+       
+    }
+
+
+}
+

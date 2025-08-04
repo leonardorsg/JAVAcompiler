@@ -1,0 +1,13 @@
+class PropIterativePartial {
+    public int compute(int param) {
+        int a;
+        int b;
+        int c;
+
+        a = 10;
+        b = a + param;
+        c = b + 5;
+
+        return c;
+    }
+}

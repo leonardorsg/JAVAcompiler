@@ -1,0 +1,11 @@
+import io;
+
+class Folding {
+
+    public static void main(String[] args) {
+        int a;
+
+        a = 10 < b.length;
+    }
+
+}

@@ -1,0 +1,10 @@
+import X;
+
+class Test {
+    public static void main(String[] args) {
+        int result;
+
+        // Static method call on class directly
+        result = X.staticMethod();
+    }
+}

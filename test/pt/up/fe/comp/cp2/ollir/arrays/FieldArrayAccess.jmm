@@ -1,0 +1,10 @@
+import ioPlus;
+class FieldArrayAccess {
+    int[] data;
+
+    public int accessField() {
+        int x;
+        x = data[2];
+        return x;
+    }
+}

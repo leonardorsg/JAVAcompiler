@@ -1,0 +1,11 @@
+class Test {
+    public int foo(){
+
+        return 3;
+    }
+
+    public static void main(String[] args) {
+        int a;
+        a.foo(); // Cannot call a method on an integer
+    }
+}

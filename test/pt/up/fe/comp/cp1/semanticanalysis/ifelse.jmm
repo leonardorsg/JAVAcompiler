@@ -1,0 +1,42 @@
+import io;
+
+class TestClass {
+
+    public int nestedConditions(int x) {
+        int output;
+
+        if (x > 1) {
+            output = 1;
+        } else if (x > 2) {
+            output = 2;
+        } else if (x < 3) {
+            output = 3;
+        } else if (x < 4) {
+            output = 4;
+        } else if (x < 5) {
+            output = 5;
+        } else if (x < 6) {
+            output = 6;
+        } else {
+            output = 99;
+        }
+
+        return output;
+    }
+
+    public static void main(String[] args) {
+        int temp;
+        TestClass instance;
+
+        instance = new TestClass();
+
+        temp = 0;
+        temp = instance.nestedConditions(temp);
+
+        temp = -1;
+        temp = instance.nestedConditions(temp);
+
+        temp = 0;
+        temp = instance.nestedConditions(temp);
+    }
+}

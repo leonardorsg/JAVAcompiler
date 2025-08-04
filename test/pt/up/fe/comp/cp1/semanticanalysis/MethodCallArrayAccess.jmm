@@ -1,0 +1,9 @@
+class A {
+    public int[] foo() {
+        return new int[3];
+    }
+
+    public void m() {
+        int x = this.foo()[0];
+    }
+}

@@ -1,0 +1,9 @@
+import External;
+
+class Test {
+    public int doSomething(External obj) {
+        obj.someMethod();
+
+        return 0;
+    }
+}

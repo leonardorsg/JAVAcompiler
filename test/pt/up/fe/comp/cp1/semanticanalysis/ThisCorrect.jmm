@@ -1,0 +1,9 @@
+class ThisCorrect {
+    public int foo() {
+        return this.bar();
+    }
+
+    public int bar() {
+        return 10;
+    }
+}

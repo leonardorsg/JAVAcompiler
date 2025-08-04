@@ -1,0 +1,9 @@
+class ThisInStatic {
+    public static void foo() {
+        int x = this.bar(); // ERRO: "this" não pode ser usado em métodos estáticos
+    }
+
+    public int bar() {
+        return 10;
+    }
+}

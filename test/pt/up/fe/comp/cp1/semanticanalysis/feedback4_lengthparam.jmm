@@ -1,0 +1,5 @@
+class ParamLength {
+    public int print(int length) {
+        return 0;
+    }
+}

@@ -1,0 +1,12 @@
+import B;
+
+class A {
+    public B foo() {
+        return new B();
+    }
+
+    public int test() {
+        this.foo().bar(); // deve assumir tipo "B"
+        return 0;
+    }
+}

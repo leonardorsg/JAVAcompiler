@@ -1,0 +1,60 @@
+import io;
+
+class Basic {
+
+    public boolean invert(boolean value) {
+        return !value;
+    }
+
+    public int absolute(int number) {
+        return -number;
+    }
+
+    public int add(int x, int y) {
+        return x + y;
+    }
+
+    public int greater(int x, int y) {
+        int tmp;
+        return x;
+    }
+
+    public static void main(String[] args) {
+
+        int resultMax;
+        int resultSum;
+        int resultAbs;
+        boolean resultNeg;
+
+        Basic obj;
+        obj = new Basic();
+
+        resultNeg = obj.invert(true);
+
+        resultNeg = obj.invert(false);
+
+        // ======================
+
+        resultMax = obj.greater(7, 20);
+
+        resultMax = obj.greater(42, 30);
+
+        resultMax = obj.greater(-40, -22);
+
+        // ======================
+
+        resultAbs = obj.absolute(8);
+
+        resultAbs = obj.absolute(-3);
+
+        resultAbs = obj.absolute(0);
+
+        // ======================
+
+        resultSum = obj.add(8, 12);
+
+        resultSum = obj.add(40, 25);
+
+        resultSum = obj.add(-40, -22);
+    }
+}

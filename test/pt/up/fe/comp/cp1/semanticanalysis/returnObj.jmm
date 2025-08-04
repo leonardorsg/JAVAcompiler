@@ -1,0 +1,20 @@
+import io;
+import Foo;
+
+class MyClass {
+
+    public Foo createFoo() {
+        Foo obj;
+        obj = new Foo();
+        return obj;
+    }
+
+    public static void main(String[] args) {
+
+        Foo instance;
+        MyClass obj;
+        obj = new MyClass();
+
+        instance = obj.createFoo();  // Fixed method call
+    }
+}

@@ -1,0 +1,7 @@
+class C {
+    public int bar() {
+        return 10;
+        int x;
+        x = 5; // ❌ Código após return
+    }
+}

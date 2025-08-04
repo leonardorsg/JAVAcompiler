@@ -1,0 +1,33 @@
+import io;
+
+class AssignInnerScope {
+
+    public static void main(String[] args) {
+        int a;
+        int b;
+        int temp2;
+        int temp;
+        a = 3;
+        b = a; // Instead of printing 3
+
+        if (0 < 1) {
+            a = 5;
+            b = a; // Instead of printing 5
+        } else {
+            b = a; // Instead of printing 3
+        }
+
+
+        a = 2;
+        b = a; // Instead of printing 2
+
+        while (0 < 1) {
+            b = a; // Instead of printing 2
+            a = 8;
+            b = a; // Instead of printing 8
+        }
+
+        a = 7;
+        b = a; // Instead of printing 7
+    }
+}

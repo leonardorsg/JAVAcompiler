@@ -1,0 +1,18 @@
+class PropIterativeBranches {
+    public int compute(boolean flag) {
+        int a;
+        int b;
+        int result;
+
+        a = 10;
+        b = a + 5;
+
+        if (flag) {
+            result = b + 10;
+        } else {
+            result = b + 20;
+        }
+
+        return result;
+    }
+}

@@ -1,0 +1,13 @@
+class PropIterativeSequence {
+    public int compute() {
+        int a;
+        int b;
+        int c;
+
+        a = 10;
+        b = a + 10;
+        c = b + 20;
+
+        return c;
+    }
+}

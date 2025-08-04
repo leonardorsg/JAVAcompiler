@@ -1,0 +1,6 @@
+class A {
+            int foo() {
+                return 1;
+                int x = 2;
+            }
+        }

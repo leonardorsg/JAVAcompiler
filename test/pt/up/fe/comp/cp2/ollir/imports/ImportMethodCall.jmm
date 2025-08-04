@@ -1,0 +1,11 @@
+import X;
+
+class Test {
+    public static void main(String[] args) {
+        X x;
+        int result;
+
+        x = new X();
+        result = x.foo();
+    }
+}

@@ -1,0 +1,28 @@
+import io;
+
+class Basic {
+
+    int data;
+
+    public static void main(String[] args) {
+
+        int value;
+        Basic obj;
+
+        obj = new Basic();
+        value = obj.updateData(5);
+
+        value = obj.retrieveData();
+
+    }
+
+    public int updateData(int newValue) {
+        data = newValue;
+        return 0;
+    }
+
+    public int retrieveData() {
+        return data;
+    }
+
+}

@@ -1,0 +1,17 @@
+import MyUtil;
+import AnotherClass;
+
+class Test {
+    public static void main(String[] args) {
+        MyUtil util;
+        AnotherClass another;
+        int result;
+
+        util = new MyUtil();
+        another = new AnotherClass();
+
+        result = MyUtil.staticHelper();
+        result = util.process();
+        result = another.compute();
+    }
+}

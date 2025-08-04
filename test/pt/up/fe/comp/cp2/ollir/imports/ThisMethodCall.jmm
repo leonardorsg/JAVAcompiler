@@ -1,0 +1,16 @@
+import X;
+
+class Test {
+    public int foo() {
+        return 42;
+    }
+
+    public int test() {
+        int result;
+
+        // Method call using this
+        result = this.foo();
+
+        return result;
+    }
+}

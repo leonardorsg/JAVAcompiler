@@ -1,0 +1,27 @@
+import io;
+
+VarargsExample {
+    .method public static sum(nums.array.i32).i32 {
+        a.i32 :=.i32 nums[0.i32].i32;
+        b.i32 :=.i32 nums[1.i32].i32;
+        c.i32 :=.i32 nums[2.i32].i32;
+
+        result.i32 :=.i32 a.i32 +.i32 b.i32;
+        result.i32 :=.i32 result.i32 +.i32 c.i32;
+
+        ret.i32 result.i32;
+    }
+
+    .method public static main(args.array.String).V {
+        t.i32 :=.i32 3.i32;
+        arr.array.i32 :=.array.i32 new(array, t.i32).array.i32;
+        arr[0.i32].i32 :=.i32 10.i32;
+        arr[1.i32].i32 :=.i32 20.i32;
+        arr[2.i32].i32 :=.i32 5.i32;
+
+        res.i32 :=.i32 invokestatic(VarargsExample, "sum", arr.array.i32).i32;
+        invokestatic(io, "printResult", res.i32).V;
+
+        ret.V;
+    }
+}

@@ -1,0 +1,21 @@
+
+class A extends Objects{
+
+    boolean b;
+
+    public static void main(String... args) {
+        A no;
+        no = new A();
+        no.setB(1, 2, 3, true);
+
+        no.setOther(10, 20, 10, 340, 50); // Removed extra comma
+    }
+
+    public void setB(int a, int b, int c, boolean i) {
+        this.b = i;
+    }
+
+    public void setOther(int x, int y, int z, int w, int v) {
+        // Method implementation (add logic if necessary)
+    }
+}

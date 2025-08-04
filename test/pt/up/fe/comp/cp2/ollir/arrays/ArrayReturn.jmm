@@ -1,0 +1,6 @@
+import ioPlus;
+class ArrayReturn {
+    public int[] build() {
+        return new int[10];
+    }
+}

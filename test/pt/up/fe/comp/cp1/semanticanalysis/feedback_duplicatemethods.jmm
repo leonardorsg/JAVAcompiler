@@ -1,0 +1,9 @@
+class DuplicateMethods {
+    public int foo() {
+        return 1;
+    }
+
+    public int foo(int x) {
+        return x;
+    }
+}

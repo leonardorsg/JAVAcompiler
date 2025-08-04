@@ -1,0 +1,6 @@
+class Test {
+    public static void main(String[] args) {
+        int a;
+        a = 10 / 0; // Divide by zero
+    }
+}

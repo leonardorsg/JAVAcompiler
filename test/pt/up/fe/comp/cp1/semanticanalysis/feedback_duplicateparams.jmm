@@ -1,0 +1,5 @@
+class DuplicateParams {
+    public int bar(int a, int a) {
+       return a;
+    }
+}

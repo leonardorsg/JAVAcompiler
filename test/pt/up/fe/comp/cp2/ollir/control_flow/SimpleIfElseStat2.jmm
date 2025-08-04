@@ -1,0 +1,12 @@
+public class PropIfElse {
+    public int foo() {
+        boolean cond = true;
+        int a = 10;
+        if (cond) {
+            a = 10;
+        } else {
+            a = 20;
+        }
+        return a;
+    }
+}

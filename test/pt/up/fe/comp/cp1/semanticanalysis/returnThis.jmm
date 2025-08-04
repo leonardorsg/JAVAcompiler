@@ -1,0 +1,30 @@
+import io;
+
+class Handler {
+
+    public Handler initialize() {
+        return this;
+    }
+
+    public int process(Handler h, int num) {
+        return num;
+    }
+
+    public int execute() {
+        Handler instance;
+        instance = this.initialize();
+        return this.process(instance, 100); // Changed the value passed to process
+    }
+
+    public static void main(String[] args) {
+
+        Handler obj;
+        int result;
+        int outcome; // Changing assignment to another variable for distinction
+        obj = new Handler();
+
+        result = obj.execute();
+
+        outcome = result;
+    }
+}

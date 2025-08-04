@@ -1,0 +1,13 @@
+import B;
+
+class A {
+    public B foo() {
+        return new B();
+    }
+
+    public int test() {
+        this.bar(); // ❌ "bar" não existe em A
+        return 0;
+}
+}
+

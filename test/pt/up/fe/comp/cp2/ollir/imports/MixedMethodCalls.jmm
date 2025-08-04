@@ -1,0 +1,27 @@
+import X;
+
+class Test {
+    public int instanceMethod() {
+        return 10;
+    }
+
+    public int test() {
+        X x;
+        int result1;
+        int result2;
+        int result3;
+
+        x = new X();
+
+        // Static method call - should be invokestatic
+        result1 = X.staticMethod();
+
+        // Instance method call on imported object - should be invokevirtual
+        result2 = x.foo();
+
+        // Method call on this - should be invokevirtual
+        result3 = this.instanceMethod();
+
+        return result1 + result2 + result3;
+    }
+}

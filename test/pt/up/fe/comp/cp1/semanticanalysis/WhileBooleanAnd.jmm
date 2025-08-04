@@ -1,0 +1,7 @@
+class A {
+    public void m() {
+        boolean b1 = true;
+        boolean b2 = false;
+        while (b1 && b2) {}
+    }
+}

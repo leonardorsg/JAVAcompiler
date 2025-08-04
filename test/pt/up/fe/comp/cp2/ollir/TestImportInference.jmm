@@ -1,0 +1,9 @@
+import X;
+
+class TestImportInference {
+    public boolean foo(X x) {
+        boolean b;
+        b = x.bar();
+        return b;
+    }
+}

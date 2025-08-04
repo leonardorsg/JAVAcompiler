@@ -1,0 +1,7 @@
+class DuplicateVars {
+    public void baz() {
+        int x;
+        int x;
+        x = 2; // erro
+    }
+}

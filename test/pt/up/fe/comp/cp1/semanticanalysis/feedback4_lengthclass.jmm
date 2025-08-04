@@ -1,0 +1,10 @@
+class Length {
+    public int get() {
+        return 42;
+}
+    public int use() {
+        Length l;
+        l = new Length();
+        return 0;
+    }
+}

@@ -1,0 +1,7 @@
+class VarLength {
+    public int set() {
+        int length;
+        length = 10;
+        return length;
+    }
+}

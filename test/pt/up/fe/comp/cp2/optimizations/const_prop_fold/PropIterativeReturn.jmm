@@ -1,0 +1,13 @@
+class PropIterativeReturn {
+    public int compute() {
+        int a;
+        int b;
+        int c;
+
+        a = 7;
+        b = a + 3;
+        c = b * 2;
+
+        return c;
+    }
+}

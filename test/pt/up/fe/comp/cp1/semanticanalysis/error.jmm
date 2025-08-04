@@ -1,0 +1,6 @@
+class Teste {
+    public int erro() {
+        int a;
+        return a;
+    }
+}

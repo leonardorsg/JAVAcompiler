@@ -1,0 +1,7 @@
+class A {
+    void foo(int x, boolean y) {}
+
+    void m(){
+        foo(1);
+    }
+}

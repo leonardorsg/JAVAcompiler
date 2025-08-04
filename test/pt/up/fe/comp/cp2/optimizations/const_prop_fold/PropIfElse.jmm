@@ -1,0 +1,11 @@
+class PropIfElse {
+  public int foo() {
+    boolean cond;
+    int result;
+    cond = true;
+    if (cond) result = 10;
+    else       result = 20;
+    return result;
+  }
+  public static void main(String[] args) {}
+}

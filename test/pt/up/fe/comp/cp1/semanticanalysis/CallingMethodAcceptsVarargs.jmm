@@ -1,0 +1,12 @@
+class TestVarArgs {
+    public static void main() {
+        printNumbers(1, 2, 3, 4);
+    }
+    static void printNumbers(int a, int b, int c, int d) {
+        //System.out.println(a);
+        //System.out.println(b);
+        //System.out.println(c);
+        //System.out.println(d);
+
+    }
+}

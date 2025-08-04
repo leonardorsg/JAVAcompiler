@@ -1,0 +1,25 @@
+import io;
+import Bar;
+
+class Basic {
+
+    int value;
+    Bar obj;
+    Basic instance;
+
+    public int sum(int x, int y) {
+        int result;
+        result = x + this.constantValue();
+        return result;
+    }
+
+    public int constantValue() {
+        return 1 + value;
+    }
+
+    public static void main(String[] args) {
+        Basic b;
+        int result = b.sum(10 + 12 * 2, 3);
+    }
+
+}

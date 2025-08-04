@@ -1,0 +1,14 @@
+class PartialBranchAssign {
+  public int foo() {
+    int a;
+    a = 1;
+    if (this.bar() < 10) {
+      a = 0;
+    }
+    return a;
+  }
+
+  public int bar() {
+    return 5;
+  }
+}

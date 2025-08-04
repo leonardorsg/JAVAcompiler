@@ -1,0 +1,16 @@
+import MyClass;
+
+class TestImportCall {
+
+    public static void main(String[] args) {
+
+    }
+
+    public int foo() {
+        MyClass myC;
+        int x;
+
+        myC = new MyClass();
+        x = myC.getValue();
+    }
+}

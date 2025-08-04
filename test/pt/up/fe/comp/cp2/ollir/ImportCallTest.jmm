@@ -1,0 +1,13 @@
+import X;
+
+class ImportCall {
+
+    public void foo(){
+        int[] b = [1, 2, 3];
+        X x = new X();
+        b[2] = x.bar();
+    }
+
+	public static void main(String[] args) {
+	}
+}
